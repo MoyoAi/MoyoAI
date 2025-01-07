@@ -1,0 +1,10 @@
+{
+  "name": "MoyoAI",
+  "short_name": "MoyoAI",
+  "description": "MoyoAI - An intelligent interface for seamless human-to-AI interactions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a202c",
+  "theme_color": "#63b3ed",
+  "offline_page": "/offline.html"
+}

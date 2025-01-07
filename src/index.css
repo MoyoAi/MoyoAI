@@ -1,0 +1,7 @@
+/* Example of manually adding vendor prefixes */
+.some-class {
+    display: -webkit-box;  /* Safari 3.0-6.0 */
+    display: -ms-flexbox;  /* IE 10 */
+    display: flex;         /* Modern browsers */
+  }
+  
