@@ -11,5 +11,8 @@ export default defineConfig({
   },
   css: {
     postcss: './postcss.config.js',  // Reference the PostCSS config file
+    modules: {
+      localsConvention: 'camelCase',  // Enable CSS Modules with camelCase
+    },
   },
 })
