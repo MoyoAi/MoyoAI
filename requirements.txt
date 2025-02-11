@@ -86,7 +86,7 @@ torch-audiomentations==0.11.1
 torch_pitch_shift==1.2.5
 torchaudio==2.2.2
 tqdm==4.67.1
-transformers==4.47.1
+transformers==4.48.0
 typer==0.15.1
 typing_extensions==4.12.2
 urllib3==2.3.0
