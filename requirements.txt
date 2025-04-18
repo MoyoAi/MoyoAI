@@ -81,7 +81,7 @@ thinc==8.3.3
 threadpoolctl==3.5.0
 tiktoken==0.8.0
 tokenizers==0.21.0
-torch==2.2.2
+torch==2.6.0
 torch-audiomentations==0.11.1
 torch_pitch_shift==1.2.5
 torchaudio==2.2.2
