@@ -55,7 +55,7 @@ pycparser==2.22
 pydantic==2.10.4
 pydantic_core==2.27.2
 pydub==0.25.1
-Pygments==2.19.0
+Pygments==2.20.0
 python-dotenv==1.0.1
 PyYAML==6.0.2
 redis==5.2.1
