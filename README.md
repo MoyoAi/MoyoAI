@@ -17,6 +17,7 @@ Multi-tenant learning platform spanning company-admin, employee, and super-admin
 
 One production course-generation flow I shipped produced 10 comprehensive modules, 228 quiz questions, and a 133-question final exam.
 
+- Product site: [ignite.amaratechit.com](https://ignite.amaratechit.com/)
 - Company admin: [portal.ignite.amaratechit.com/admin/settings](https://portal.ignite.amaratechit.com/admin/settings)
 - Employee portal: [platform.ignite.amaratechit.com](https://platform.ignite.amaratechit.com)
 - Super-admin: [portalhub.amaratechit.com](https://portalhub.amaratechit.com)
